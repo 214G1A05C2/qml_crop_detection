@@ -20,5 +20,6 @@ Thumbs.db
 
 # Large datasets (keep data/README.md and data/samples/)
 data/plantvillage/
+data/dataset_cache/
 *.zip
 *.tar.gz
